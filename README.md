@@ -39,17 +39,3 @@
 ![LangChain](https://img.shields.io/badge/LangChain-AI_Framework-1C3C3C?style=for-the-badge&logo=langchain)
 ![AI](https://img.shields.io/badge/AI_Integration-In_Progress-F59E0B?style=for-the-badge)
 
-## 📈 Recent Activity / Actividad reciente
-
-<!--START_SECTION:activity-->
-1. 🗣 Commented on [#2](https://github.com/jhforero/claude-tetris/issues/2#issuecomment-7233314849) in [jhforero/claude-tetris](https://github.com/jhforero/claude-tetris)
-2. ❗ Opened issue [#2](https://github.com/jhforero/claude-tetris/issues/2) in [jhforero/claude-tetris](https://github.com/jhforero/claude-tetris)
-3. 🎉 Merged PR [#1](https://github.com/jhforero/claude-tetris/pull/1) in [jhforero/claude-tetris](https://github.com/jhforero/claude-tetris)
-4. 💪 Opened PR [#1](https://github.com/jhforero/claude-tetris/pull/1) in [jhforero/claude-tetris](https://github.com/jhforero/claude-tetris)
-5. ❗ Opened issue [#1](https://github.com/jhforero/opencode-asteroids/issues/1) in [jhforero/opencode-asteroids](https://github.com/jhforero/opencode-asteroids)
-6. ❗ Opened issue [#4](https://github.com/jhforero/repository/issues/4) in [jhforero/repository](https://github.com/jhforero/repository)
-7. ❗ Opened issue [#3](https://github.com/jhforero/repository/issues/3) in [jhforero/repository](https://github.com/jhforero/repository)
-8. 🎉 Merged PR [#2](https://github.com/jhforero/repository/pull/2) in [jhforero/repository](https://github.com/jhforero/repository)
-9. 💪 Opened PR [#2](https://github.com/jhforero/repository/pull/2) in [jhforero/repository](https://github.com/jhforero/repository)
-10. ❗ Opened issue [#1](https://github.com/jhforero/repository/issues/1) in [jhforero/repository](https://github.com/jhforero/repository)
-<!--END_SECTION:activity-->
