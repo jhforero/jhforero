@@ -2,9 +2,9 @@
 
 ## 👨‍💻 About me / Sobre mí
 
-**EN:** Software engineer with 10+ years of experience designing and building enterprise-grade solutions. Specialized in enterprise software architecture, with a strong focus on clean code, SOLID principles, and scalable systems. Currently learning AI integration patterns, RAG, and MCP protocols.
+**EN:** Software engineer with experience designing and building enterprise-grade solutions. Specialized in enterprise software architecture, with a strong focus on clean code, SOLID principles, and scalable systems. Currently learning AI integration patterns, RAG, and MCP protocols.
 
-**ES:** Ingeniero de software con más de 10 años de experiencia diseñando y construyendo soluciones empresariales. Especializado en arquitectura de software empresarial, con enfoque en código limpio, principios SOLID y sistemas escalables. Actualmente aprendiendo patrones de integración con IA, RAG y MCP.
+**ES:** Ingeniero de software con experiencia diseñando y construyendo soluciones empresariales. Especializado en arquitectura de software empresarial, con enfoque en código limpio, principios SOLID y sistemas escalables. Actualmente aprendiendo patrones de integración con IA, RAG y MCP.
 
 ---
 
