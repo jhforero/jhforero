@@ -1,13 +1,4 @@
-<div align="center">
-
-</div>
-
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=0EA5E9&center=true&vCenter=true&width=550&lines=10%2B+Years+Building+Enterprise+Software;C%23+%7C+.NET+%7C+Angular+%7C+SQL+Server;Clean+Architecture+%7C+Microservices;Currently+exploring+AI+%7C+RAG+%7C+MCP)](https://git.io/typing-svg)
-</div>
-
----
+--
 
 ## 👨‍💻 About me / Sobre mí
 
@@ -48,30 +39,7 @@
 ![LangChain](https://img.shields.io/badge/LangChain-AI_Framework-1C3C3C?style=for-the-badge&logo=langchain)
 ![AI](https://img.shields.io/badge/AI_Integration-In_Progress-F59E0B?style=for-the-badge)
 
----
-
-## 🎓 Education / Formación
-
-- 🏅 **Specialization in Enterprise Software Architecture**
-- 💻 10+ years of hands-on engineering experience
-
----
-
-## 🔍 Keywords / Palabras clave
-<!-- SEO & AI discoverability -->
-`C#` | `.NET` | `.NET Core` | `ASP.NET` | `Angular` | `React` | `SQL Server` | `PostgreSQL` | `Microservices` | `Clean Architecture` | `SOLID` | `Design Patterns` | `Singleton` | `Unit of Work` | `Repository Pattern` | `CQRS` | `DDD` | `Domain Driven Design` | `Enterprise Architecture` | `Terraform` | `IaC` | `RAG` | `MCP` | `LangChain` | `AI` | `Backend Developer` | `Frontend Developer` | `Software Architect` | `Colombia`
-
----
-
 ## 📫 Contact / Contacto
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-jhforero-181717?style=for-the-badge&logo=github)](https://github.com/jhforero)
-
-</div>
-
----
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0EA5E9&height=100&section=footer" />
