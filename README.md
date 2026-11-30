@@ -39,12 +39,6 @@
 ![LangChain](https://img.shields.io/badge/LangChain-AI_Framework-1C3C3C?style=for-the-badge&logo=langchain)
 ![AI](https://img.shields.io/badge/AI_Integration-In_Progress-F59E0B?style=for-the-badge)
 
-## 📫 Contact / Contacto
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0EA5E9&height=100&section=footer" />
-</div>
-
 ## 📈 Recent Activity / Actividad reciente
 
 <!--START_SECTION:activity-->
